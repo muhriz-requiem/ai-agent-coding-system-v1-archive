@@ -4,7 +4,7 @@ A 3-tier hierarchical multi-agent coding orchestrator (Python 3.10+, Pydantic v2
 targeting the OpenRouter API. Runs end-to-end offline in DEMO_MODE. Includes a Kaggle
 domain pack, a secrets-and-egress layer, and a circuit breaker.
 
-> **Where this led:** the rebuild made from the diagnosis in this record — [ai-agent-coding-system-v3](https://github.com/muhriz-requiem/ai-agent-coding-system-v3).
+> **Where this led:** the rebuild made from the diagnosis in this record - [ai-agent-coding-system](https://github.com/muhriz-requiem/ai-agent-coding-system).
 
 > ## Why this repository is published
 >
